@@ -1,3 +1,122 @@
 <resources>
     <string name="app_name">Phone Smooth</string>
+
+    <!-- Dashboard -->
+    <string name="score_label">Phone health</string>
+    <string name="verdict_good">Your phone is in good shape.</string>
+    <string name="verdict_ok">Your phone is okay, but it can be better.</string>
+    <string name="verdict_bad">Your phone needs a clean-up.</string>
+    <string name="tip_storage">Storage is getting full. Start with Big files or Duplicate files.</string>
+    <string name="tip_unused">You have %1$d apps you have not opened in 30 days. Removing them helps.</string>
+    <string name="tip_ram">Memory is heavily used. Restart your phone once.</string>
+    <string name="tip_none">Everything looks fine. Keep about 20% of storage free.</string>
+    <string name="card_storage">Storage</string>
+    <string name="card_ram">Memory (RAM)</string>
+    <string name="card_battery">Battery</string>
+    <string name="storage_detail">%1$s used of %2$s (%3$s free)</string>
+    <string name="ram_detail">%1$s used of %2$s (%3$s free)</string>
+    <string name="battery_detail">%1$d%% · %2$s</string>
+    <string name="tools_title">Tools</string>
+    <string name="tool_large">Big files</string>
+    <string name="tool_large_sub">Find space hogs</string>
+    <string name="tool_dup">Duplicate files</string>
+    <string name="tool_dup_sub">Same file, many copies</string>
+    <string name="tool_appstorage">App storage</string>
+    <string name="tool_appstorage_sub">Which app uses most</string>
+    <string name="tool_unused">Unused apps</string>
+    <string name="tool_unused_sub">Not opened in 30 days</string>
+    <string name="tool_wa">WhatsApp junk</string>
+    <string name="tool_wa_sub">Old media files</string>
+    <string name="tool_battery">Battery</string>
+    <string name="tool_battery_sub">Health and tips</string>
+    <string name="freed_total">Total cleaned so far: %1$s</string>
+    <string name="footer_tip">Tip: restart your phone once a week.</string>
+
+    <!-- File screens -->
+    <string name="title_large">Big files</string>
+    <string name="title_dup">Duplicate files</string>
+    <string name="title_wa">WhatsApp junk</string>
+    <string name="desc_large">Files larger than 50 MB, biggest first. Tick the ones you do not need.</string>
+    <string name="desc_dup">Identical copies of the same file. The oldest copy is kept and the others are ticked.</string>
+    <string name="desc_wa">WhatsApp photos, videos, voice notes and documents older than 30 days. Files you sent are skipped. Deleted media will not show in chats.</string>
+    <string name="perm_files_text">To find files, this app needs \"All files access\". Your files never leave your phone.</string>
+    <string name="perm_files_btn">Give permission</string>
+    <string name="scanning">Scanning… please wait</string>
+    <string name="scan_done_count">%1$d files · %2$s</string>
+    <string name="nothing_found">Nothing found. Your phone is clean here!</string>
+    <string name="delete_btn">Delete selected (%1$s)</string>
+    <string name="delete_btn_none">Select files to delete</string>
+    <string name="confirm_title">Delete these files?</string>
+    <string name="confirm_msg">%1$d files (%2$s) will be deleted permanently. This cannot be undone.</string>
+    <string name="confirm_yes">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="deleted_toast">Cleaned %1$s</string>
+    <string name="dup_keep_one">Keep at least one copy in every group.</string>
+    <string name="dup_group">Group %1$d · %2$d copies · %3$s each</string>
+
+    <!-- App screens -->
+    <string name="title_appstorage">App storage</string>
+    <string name="title_unused">Unused apps</string>
+    <string name="desc_appstorage">Apps using the most space. Tap an app, then choose Storage and Clear cache.</string>
+    <string name="desc_unused">Apps not opened in the last 30 days. Tap an app to uninstall it.</string>
+    <string name="perm_usage_text">Usage access is needed to see this. Your data stays on your phone.</string>
+    <string name="perm_usage_btn">Give permission</string>
+    <string name="app_sub_storage">Total %1$s · Cache %2$s</string>
+    <string name="app_sub_unused_never">Not opened recently</string>
+    <string name="app_sub_unused_days">Last opened %1$d days ago</string>
+    <string name="no_unused">Great! You have no unused apps.</string>
+    <string name="cant_uninstall">This app cannot be removed here.</string>
+    <string name="loading">Loading… please wait</string>
+
+    <!-- Battery -->
+    <string name="title_battery">Battery</string>
+    <string name="bat_level">Charge level</string>
+    <string name="bat_status">Status</string>
+    <string name="bat_source">Power source</string>
+    <string name="bat_health">Battery health</string>
+    <string name="bat_temp">Temperature</string>
+    <string name="bat_voltage">Voltage</string>
+    <string name="bat_tech">Technology</string>
+    <string name="bat_level_value">%1$d%%</string>
+    <string name="bat_temp_value">%1$.1f °C</string>
+    <string name="bat_voltage_value">%1$.2f V</string>
+    <string name="status_charging">Charging</string>
+    <string name="status_discharging">Discharging</string>
+    <string name="status_full">Full</string>
+    <string name="status_notcharging">Not charging</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="src_none">On battery</string>
+    <string name="src_ac">AC charger</string>
+    <string name="src_usb">USB</string>
+    <string name="src_wireless">Wireless</string>
+    <string name="health_good">Good</string>
+    <string name="health_overheat">Overheated</string>
+    <string name="health_dead">Dead</string>
+    <string name="health_overvoltage">Over voltage</string>
+    <string name="health_cold">Too cold</string>
+    <string name="health_failure">Failure</string>
+    <string name="health_unknown">Unknown</string>
+    <string name="bat_tips_title">Battery tips</string>
+    <string name="bat_tips">• Keep the charge between 20% and 80%\n• Avoid charging in hot places\n• Lower screen brightness and screen timeout\n• Turn off Bluetooth and GPS when not needed</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Settings</string>
+    <string name="set_language">Language</string>
+    <string name="lang_en">English</string>
+    <string name="lang_hi">हिन्दी</string>
+    <string name="set_reminder">Reminders</string>
+    <string name="set_reminder_sub">Daily check for low storage and a weekly restart tip</string>
+    <string name="set_history">Cleaning history</string>
+    <string name="hist_total">Total cleaned: %1$s</string>
+    <string name="hist_empty">Nothing cleaned yet.</string>
+    <string name="hist_clear">Clear history</string>
+    <string name="hist_item">%1$s · %2$s · %3$s</string>
+
+    <!-- Notifications and widget -->
+    <string name="notif_channel">Reminders</string>
+    <string name="notif_storage_low">Only %1$d%% of your storage is free. Time to clean up.</string>
+    <string name="notif_restart">Weekly tip: restart your phone for smoother performance.</string>
+    <string name="widget_desc">Phone health at a glance</string>
+    <string name="widget_title">Phone health</string>
+    <string name="widget_storage">%1$s free</string>
 </resources>

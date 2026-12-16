@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Phone Smooth</string>
+
+    <!-- Dashboard -->
+    <string name="score_label">फ़ोन की सेहत</string>
+    <string name="verdict_good">आपका फ़ोन बढ़िया हालत में है।</string>
+    <string name="verdict_ok">आपका फ़ोन ठीक है, पर और बेहतर हो सकता है।</string>
+    <string name="verdict_bad">आपके फ़ोन को सफ़ाई की ज़रूरत है।</string>
+    <string name="tip_storage">स्टोरेज भरता जा रहा है। पहले बड़ी फ़ाइलें या डुप्लीकेट फ़ाइलें देखें।</string>
+    <string name="tip_unused">%1$d ऐप्स आपने 30 दिन से नहीं खोले। इन्हें हटाने से फ़ायदा होगा।</string>
+    <string name="tip_ram">मेमोरी बहुत भरी है। फ़ोन को एक बार रीस्टार्ट करें।</string>
+    <string name="tip_none">सब ठीक लग रहा है। स्टोरेज का लगभग 20% खाली रखें।</string>
+    <string name="card_storage">स्टोरेज</string>
+    <string name="card_ram">मेमोरी (RAM)</string>
+    <string name="card_battery">बैटरी</string>
+    <string name="storage_detail">%2$s में से %1$s इस्तेमाल (%3$s खाली)</string>
+    <string name="ram_detail">%2$s में से %1$s इस्तेमाल (%3$s खाली)</string>
+    <string name="battery_detail">%1$d%% · %2$s</string>
+    <string name="tools_title">टूल्स</string>
+    <string name="tool_large">बड़ी फ़ाइलें</string>
+    <string name="tool_large_sub">जगह घेरने वाली फ़ाइलें</string>
+    <string name="tool_dup">डुप्लीकेट फ़ाइलें</string>
+    <string name="tool_dup_sub">एक फ़ाइल की कई कॉपी</string>
+    <string name="tool_appstorage">ऐप स्टोरेज</string>
+    <string name="tool_appstorage_sub">कौन सी ऐप सबसे ज़्यादा</string>
+    <string name="tool_unused">बेकार ऐप्स</string>
+    <string name="tool_unused_sub">30 दिन से नहीं खुलीं</string>
+    <string name="tool_wa">WhatsApp कचरा</string>
+    <string name="tool_wa_sub">पुरानी मीडिया फ़ाइलें</string>
+    <string name="tool_battery">बैटरी</string>
+    <string name="tool_battery_sub">सेहत और टिप्स</string>
+    <string name="freed_total">अब तक कुल सफ़ाई: %1$s</string>
+    <string name="footer_tip">टिप: हफ़्ते में एक बार फ़ोन रीस्टार्ट करें।</string>
+
+    <!-- File screens -->
+    <string name="title_large">बड़ी फ़ाइलें</string>
+    <string name="title_dup">डुप्लीकेट फ़ाइलें</string>
+    <string name="title_wa">WhatsApp कचरा</string>
+    <string name="desc_large">50 MB से बड़ी फ़ाइलें, सबसे बड़ी पहले। जो ज़रूरी नहीं उन पर टिक करें।</string>
+    <string name="desc_dup">एक जैसी फ़ाइलों की कॉपी। सबसे पुरानी कॉपी रखी जाती है और बाकी पर टिक लगा होता है।</string>
+    <string name="desc_wa">30 दिन से पुरानी WhatsApp फ़ोटो, वीडियो, वॉइस नोट और डॉक्यूमेंट। आपकी भेजी हुई फ़ाइलें छोड़ दी जाती हैं। हटाई गई मीडिया चैट में नहीं दिखेगी।</string>
+    <string name="perm_files_text">फ़ाइलें ढूँढने के लिए इस ऐप को \"सभी फ़ाइलों की अनुमति\" चाहिए। आपकी फ़ाइलें फ़ोन से बाहर नहीं जातीं।</string>
+    <string name="perm_files_btn">अनुमति दें</string>
+    <string name="scanning">स्कैन हो रहा है… कृपया रुकें</string>
+    <string name="scan_done_count">%1$d फ़ाइलें · %2$s</string>
+    <string name="nothing_found">कुछ नहीं मिला। यहाँ आपका फ़ोन साफ़ है!</string>
+    <string name="delete_btn">चुनी हुई हटाएँ (%1$s)</string>
+    <string name="delete_btn_none">हटाने के लिए फ़ाइलें चुनें</string>
+    <string name="confirm_title">ये फ़ाइलें हटाएँ?</string>
+    <string name="confirm_msg">%1$d फ़ाइलें (%2$s) हमेशा के लिए हट जाएँगी। इसे वापस नहीं लाया जा सकता।</string>
+    <string name="confirm_yes">हटाएँ</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="deleted_toast">%1$s जगह खाली हुई</string>
+    <string name="dup_keep_one">हर ग्रुप में कम से कम एक कॉपी रखें।</string>
+    <string name="dup_group">ग्रुप %1$d · %2$d कॉपी · हर एक %3$s</string>
+
+    <!-- App screens -->
+    <string name="title_appstorage">ऐप स्टोरेज</string>
+    <string name="title_unused">बेकार ऐप्स</string>
+    <string name="desc_appstorage">सबसे ज़्यादा जगह लेने वाली ऐप्स। किसी ऐप पर टैप करें, फिर Storage और Clear cache चुनें।</string>
+    <string name="desc_unused">पिछले 30 दिन से न खुली ऐप्स। हटाने के लिए ऐप पर टैप करें।</string>
+    <string name="perm_usage_text">यह देखने के लिए Usage access चाहिए। आपका डेटा फ़ोन में ही रहता है।</string>
+    <string name="perm_usage_btn">अनुमति दें</string>
+    <string name="app_sub_storage">कुल %1$s · कैश %2$s</string>
+    <string name="app_sub_unused_never">हाल में नहीं खोली</string>
+    <string name="app_sub_unused_days">आखिरी बार %1$d दिन पहले खोली</string>
+    <string name="no_unused">बढ़िया! कोई बेकार ऐप नहीं है।</string>
+    <string name="cant_uninstall">यह ऐप यहाँ से नहीं हट सकती।</string>
+    <string name="loading">लोड हो रहा है… कृपया रुकें</string>
+
+    <!-- Battery -->
+    <string name="title_battery">बैटरी</string>
+    <string name="bat_level">चार्ज लेवल</string>
+    <string name="bat_status">स्थिति</string>
+    <string name="bat_source">पावर स्रोत</string>
+    <string name="bat_health">बैटरी की सेहत</string>
+    <string name="bat_temp">तापमान</string>
+    <string name="bat_voltage">वोल्टेज</string>
+    <string name="bat_tech">तकनीक</string>
+    <string name="bat_level_value">%1$d%%</string>
+    <string name="bat_temp_value">%1$.1f °C</string>
+    <string name="bat_voltage_value">%1$.2f V</string>
+    <string name="status_charging">चार्ज हो रही है</string>
+    <string name="status_discharging">इस्तेमाल हो रही है</string>
+    <string name="status_full">पूरी चार्ज</string>
+    <string name="status_notcharging">चार्ज नहीं हो रही</string>
+    <string name="status_unknown">पता नहीं</string>
+    <string name="src_none">बैटरी पर</string>
+    <string name="src_ac">AC चार्जर</string>
+    <string name="src_usb">USB</string>
+    <string name="src_wireless">वायरलेस</string>
+    <string name="health_good">अच्छी</string>
+    <string name="health_overheat">ज़्यादा गर्म</string>
+    <string name="health_dead">खराब</string>
+    <string name="health_overvoltage">ज़्यादा वोल्टेज</string>
+    <string name="health_cold">बहुत ठंडी</string>
+    <string name="health_failure">फ़ेल</string>
+    <string name="health_unknown">पता नहीं</string>
+    <string name="bat_tips_title">बैटरी टिप्स</string>
+    <string name="bat_tips">• चार्ज 20% से 80% के बीच रखें\n• गर्म जगह पर चार्ज न करें\n• स्क्रीन की ब्राइटनेस और टाइमआउट कम रखें\n• ज़रूरत न हो तो Bluetooth और GPS बंद रखें</string>
+
+    <!-- Settings -->
+    <string name="title_settings">सेटिंग्स</string>
+    <string name="set_language">भाषा</string>
+    <string name="lang_en">English</string>
+    <string name="lang_hi">हिन्दी</string>
+    <string name="set_reminder">रिमाइंडर</string>
+    <string name="set_reminder_sub">कम स्टोरेज की रोज़ जाँच और हफ़्ते में एक बार रीस्टार्ट की याद</string>
+    <string name="set_history">सफ़ाई का इतिहास</string>
+    <string name="hist_total">कुल सफ़ाई: %1$s</string>
+    <string name="hist_empty">अभी तक कुछ साफ़ नहीं किया।</string>
+    <string name="hist_clear">इतिहास मिटाएँ</string>
+    <string name="hist_item">%1$s · %2$s · %3$s</string>
+
+    <!-- Notifications and widget -->
+    <string name="notif_channel">रिमाइंडर</string>
+    <string name="notif_storage_low">आपका सिर्फ़ %1$d%% स्टोरेज खाली है। सफ़ाई का समय हो गया।</string>
+    <string name="notif_restart">हफ़्ते की टिप: बेहतर चलने के लिए फ़ोन रीस्टार्ट करें।</string>
+    <string name="widget_desc">फ़ोन की सेहत एक नज़र में</string>
+    <string name="widget_title">फ़ोन की सेहत</string>
+    <string name="widget_storage">%1$s खाली</string>
+</resources>

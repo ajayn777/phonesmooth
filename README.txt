@@ -1,26 +1,32 @@
-PHONE SMOOTH - chalane ka tareeka
-=================================
-1. Computer par Android Studio install karein (free): developer.android.com/studio
-2. Android Studio mein  File > Open  > is "PhoneSmooth" folder ko chunein.
-3. Pehli baar "Gradle sync" apne aap chalega (internet chahiye) - 2-5 minute rukein.
-4. Phone mein Settings > About phone > "Build number" par 7 baar tap karein (Developer mode on).
-   Phir Developer options > USB debugging on karein.
-5. Phone ko USB se jodein, Android Studio mein upar hare Run (play) button dabayein.
+PHONE SMOOTH v2.0
+=================
+Features:
+- Phone Health Score (0-100) + saral salaah
+- Storage, RAM aur Battery ka live status
+- Badi files (50 MB+) dhundo aur hatao
+- Duplicate files dhundo (sabse purani copy bachti hai)
+- App-wise storage (kaun si app kitni jagah le rahi hai)
+- Bekaar apps (30 din se nahi khuli) - tap karke uninstall
+- WhatsApp junk (30 din se purani media)
+- Battery ki jaankari aur tips
+- Home screen widget (phone ki sehat ek nazar mein)
+- Reminder (kam storage ka alert + hafte mein restart ki yaad)
+- Hindi / English switch
+- Dark mode (phone ki setting ke hisaab se)
+- Safaayi ka history (ab tak kitni jagah khali ki)
 
-App mein kya hai:
-- Storage aur RAM ka live status + saral "theek hai / saaf karein" sandesh
-- Buttons jo seedha sahi Settings page kholte hain (cache saaf, apps hatao, background roko)
-- Jo apps 30 din se use nahi hui unki list, tap karke uninstall
-  (iske liye ek baar Usage access permission deni hoti hai)
+APK BANANE KA TAREEKA (GitHub se)
+---------------------------------
+1. Apni repository mein purani files ki jagah is folder ki SAARI files upload karein
+   (app folder, build.gradle, settings.gradle, gradle.properties, README.txt).
+   Naam same hone par GitHub purani file replace kar deta hai.
+   .github/workflows/build-apk.yml pehle se aapki repository mein hai, use mat chhedein.
+2. Actions tab > "Build APK" ka naya run apne aap shuru hoga (ya Run workflow dabayein).
+3. Hara tick aane par Artifacts se PhoneSmooth-apk download karein.
+4. Zip kholkar app-debug.apk install karein (purani app ke upar update ho jayegi).
 
-Dhyan: Android doosri apps ko zabardasti band nahi karne deta, isliye app aapko
-sahi jagah tak le jaati hai aur kaam aap ek tap mein khud karte hain.
-
-BINA COMPUTER KE APK BANANA (GitHub se)
----------------------------------------
-1. github.com par free account banayein > New repository (naam: PhoneSmooth).
-2. "uploading an existing file" se is folder ki SAARI files upload karein
-   (.github folder samet - hidden folder hai, isliye zip kholkar poora folder drag karein).
-3. Upar "Actions" tab kholein > "Build APK" > "Run workflow".
-4. 5-8 minute baad run khulkar neeche "Artifacts" mein PhoneSmooth-apk download karein.
-5. Zip kholkar app-debug.apk phone mein install karein.
+PERMISSIONS (sab aap khud dete hain, kuch bhi apne aap nahi hota):
+- All files access: badi/duplicate/WhatsApp files dhundne aur hatane ke liye
+- Usage access: bekaar apps aur app-storage dekhne ke liye
+- Notifications: sirf reminder on karne par
+App internet use nahi karti. Koi data phone se bahar nahi jata.
