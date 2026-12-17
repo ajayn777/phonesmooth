@@ -23,6 +23,7 @@ class MainActivity : AppCompatActivity() {
         bindTile(R.id.tileAppStorage) { openApps(AppListActivity.MODE_STORAGE) }
         bindTile(R.id.tileUnused) { openApps(AppListActivity.MODE_UNUSED) }
         bindTile(R.id.tileBattery) { startActivity(Intent(this, BatteryActivity::class.java)) }
+        bindTile(R.id.tileBackground) { startActivity(Intent(this, BackgroundActivity::class.java)) }
         bindTile(R.id.btnSettings) { startActivity(Intent(this, SettingsActivity::class.java)) }
 
         val isHindi = resources.configuration.locales[0].language == "hi"

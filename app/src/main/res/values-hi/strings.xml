@@ -119,4 +119,23 @@
     <string name="widget_desc">फ़ोन की सेहत एक नज़र में</string>
     <string name="widget_title">फ़ोन की सेहत</string>
     <string name="widget_storage">%1$s खाली</string>
+
+    <!-- Background apps -->
+    <string name="tool_bg">बैकग्राउंड ऐप्स</string>
+    <string name="tool_bg_sub">छिपकर चलने वाली ऐप्स रोकें</string>
+    <string name="title_bg">बैकग्राउंड ऐप्स</string>
+    <string name="bg_intro">Android किसी भी ऐप को दूसरी ऐप्स ज़बरदस्ती बंद करने नहीं देता। इसलिए यह स्क्रीन आपको सही जगह तक ले जाती है और काम आप एक टैप में पूरा करते हैं।</string>
+    <string name="bg_recent">1. हाल में खोली गई ऐप्स</string>
+    <string name="bg_recent_desc">हाल में खोली ऐप्स देखें। किसी पर टैप करें, फिर Force stop दबाएँ।</string>
+    <string name="bg_battery">2. बैकग्राउंड गतिविधि रोकें</string>
+    <string name="bg_battery_desc">कोई ऐप चुनकर उसे Restricted या Optimized करें ताकि वह छिपकर न चले।</string>
+    <string name="bg_services">3. चल रही सर्विसेज़</string>
+    <string name="bg_services_desc">अभी क्या चल रहा है यह दिखाता है (Developer options के अंदर)। अगर छिपा हो: Settings, About phone, फिर Build number पर 7 बार टैप करें।</string>
+    <string name="bg_data">4. बैकग्राउंड डेटा</string>
+    <string name="bg_data_desc">देखें कि कौन सी ऐप इंटरनेट इस्तेमाल करती है और उसका बैकग्राउंड डेटा बंद करें।</string>
+    <string name="title_recent">हाल में खोली गई ऐप्स</string>
+    <string name="desc_recent">पिछले 6 घंटे में खोली गई ऐप्स अब भी बैकग्राउंड में चल सकती हैं। ऐप पर टैप करें, फिर Force stop दबाएँ।</string>
+    <string name="app_sub_recent_min">%1$d मिनट पहले खोली</string>
+    <string name="app_sub_recent_hr">%1$d घंटे पहले खोली</string>
+    <string name="no_recent">हाल में कोई ऐप नहीं खोली गई।</string>
 </resources>

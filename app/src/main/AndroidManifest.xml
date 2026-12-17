@@ -43,6 +43,7 @@
         <activity android:name=".FileListActivity" android:exported="false" />
         <activity android:name=".AppListActivity" android:exported="false" />
         <activity android:name=".BatteryActivity" android:exported="false" />
+        <activity android:name=".BackgroundActivity" android:exported="false" />
         <activity android:name=".SettingsActivity" android:exported="false" />
 
         <receiver

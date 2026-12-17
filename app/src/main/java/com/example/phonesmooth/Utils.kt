@@ -171,6 +171,39 @@ object Utils {
         return out.sortedBy { it.lastUsed }
     }
 
+    /** Apps opened in the last [hours] hours (they may still run in background). Null = no usage access. */
+    fun recentApps(ctx: Context, hours: Int): List<UnusedApp>? {
+        if (!hasUsageAccess(ctx)) return null
+        val usm = ctx.getSystemService(Context.USAGE_STATS_SERVICE) as UsageStatsManager
+        val now = System.currentTimeMillis()
+        val lastUsed = HashMap<String, Long>()
+        val stats = usm.queryUsageStats(UsageStatsManager.INTERVAL_DAILY, now - 2 * DAY, now)
+        if (stats != null) {
+            for (s in stats) {
+                val prev = lastUsed[s.packageName] ?: 0L
+                if (s.lastTimeUsed > prev) lastUsed[s.packageName] = s.lastTimeUsed
+            }
+        }
+        val cutoff = now - hours * 60L * 60 * 1000
+        val pm = ctx.packageManager
+        val out = ArrayList<UnusedApp>()
+        for ((pkg, last) in lastUsed) {
+            if (last < cutoff) continue
+            if (pkg == ctx.packageName) continue
+            val ai = try {
+                pm.getApplicationInfo(pkg, 0)
+            } catch (e: Exception) {
+                continue
+            }
+            val isSystem = (ai.flags and ApplicationInfo.FLAG_SYSTEM) != 0
+            val isUpdatedSystem = (ai.flags and ApplicationInfo.FLAG_UPDATED_SYSTEM_APP) != 0
+            if (isSystem && !isUpdatedSystem) continue
+            if (pm.getLaunchIntentForPackage(pkg) == null) continue
+            out.add(UnusedApp(ai, last))
+        }
+        return out.sortedByDescending { it.lastUsed }
+    }
+
     /** 0-100. unusedCount = null when it is not known. */
     fun healthScore(ctx: Context, unusedCount: Int?): Int {
         var s = 100

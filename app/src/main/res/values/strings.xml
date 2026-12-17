@@ -119,4 +119,23 @@
     <string name="widget_desc">Phone health at a glance</string>
     <string name="widget_title">Phone health</string>
     <string name="widget_storage">%1$s free</string>
+
+    <!-- Background apps -->
+    <string name="tool_bg">Background apps</string>
+    <string name="tool_bg_sub">Stop what runs unseen</string>
+    <string name="title_bg">Background apps</string>
+    <string name="bg_intro">Android does not let any app force-close other apps by itself. So this screen takes you to the right place, and you finish the job with one tap.</string>
+    <string name="bg_recent">1. Recently opened apps</string>
+    <string name="bg_recent_desc">See the apps you opened lately. Tap one, then press Force stop.</string>
+    <string name="bg_battery">2. Restrict background activity</string>
+    <string name="bg_battery_desc">Choose an app and set it to Restricted or Optimized so it cannot run unseen.</string>
+    <string name="bg_services">3. Running services</string>
+    <string name="bg_services_desc">Shows what is running right now (inside Developer options). If it is hidden: Settings, About phone, then tap Build number 7 times.</string>
+    <string name="bg_data">4. Background data</string>
+    <string name="bg_data_desc">See which apps use the internet and turn off their background data.</string>
+    <string name="title_recent">Recently opened apps</string>
+    <string name="desc_recent">Apps opened in the last 6 hours may still be running in the background. Tap an app, then press Force stop.</string>
+    <string name="app_sub_recent_min">Opened %1$d min ago</string>
+    <string name="app_sub_recent_hr">Opened %1$d hr ago</string>
+    <string name="no_recent">No recently opened apps.</string>
 </resources>

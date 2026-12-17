@@ -23,6 +23,7 @@ class AppListActivity : AppCompatActivity() {
         const val EXTRA_MODE = "mode"
         const val MODE_STORAGE = "storage"
         const val MODE_UNUSED = "unused"
+        const val MODE_RECENT = "recent"
     }
 
     private lateinit var mode: String
@@ -41,10 +42,18 @@ class AppListActivity : AppCompatActivity() {
 
         findViewById<View>(R.id.headerBack).setOnClickListener { finish() }
         findViewById<TextView>(R.id.headerTitle).text = getString(
-            if (mode == MODE_UNUSED) R.string.title_unused else R.string.title_appstorage
+            when (mode) {
+                MODE_UNUSED -> R.string.title_unused
+                MODE_RECENT -> R.string.title_recent
+                else -> R.string.title_appstorage
+            }
         )
         findViewById<TextView>(R.id.tvDesc).text = getString(
-            if (mode == MODE_UNUSED) R.string.desc_unused else R.string.desc_appstorage
+            when (mode) {
+                MODE_UNUSED -> R.string.desc_unused
+                MODE_RECENT -> R.string.desc_recent
+                else -> R.string.desc_appstorage
+            }
         )
 
         panelPerm = findViewById(R.id.panelPerm)
@@ -102,7 +111,11 @@ class AppListActivity : AppCompatActivity() {
         tvEmpty.visibility = View.GONE
 
         Thread {
-            val built = if (mode == MODE_UNUSED) buildUnused() else buildStorage()
+            val built = when (mode) {
+                MODE_UNUSED -> buildUnused()
+                MODE_RECENT -> buildRecent()
+                else -> buildStorage()
+            }
             runOnUiThread {
                 if (isFinishing || isDestroyed) return@runOnUiThread
                 loading = false
@@ -112,7 +125,11 @@ class AppListActivity : AppCompatActivity() {
                 panelProgress.visibility = View.GONE
                 if (rows.isEmpty()) {
                     tvEmpty.text = getString(
-                        if (mode == MODE_UNUSED) R.string.no_unused else R.string.nothing_found
+                        when (mode) {
+                            MODE_UNUSED -> R.string.no_unused
+                            MODE_RECENT -> R.string.no_recent
+                            else -> R.string.nothing_found
+                        }
                     )
                     tvEmpty.visibility = View.VISIBLE
                     list.visibility = View.GONE
@@ -134,6 +151,29 @@ class AppListActivity : AppCompatActivity() {
             } else {
                 val days = ((now - u.lastUsed) / (24L * 60 * 60 * 1000)).toInt()
                 getString(R.string.app_sub_unused_days, days)
+            }
+            out.add(
+                AppRow(
+                    pm.getApplicationLabel(u.info).toString(),
+                    sub,
+                    u.info.packageName,
+                    pm.getApplicationIcon(u.info)
+                )
+            )
+        }
+        return out
+    }
+
+    private fun buildRecent(): List<AppRow> {
+        val pm = packageManager
+        val now = System.currentTimeMillis()
+        val out = ArrayList<AppRow>()
+        for (u in Utils.recentApps(this, 6) ?: emptyList()) {
+            val mins = ((now - u.lastUsed) / (60L * 1000)).toInt().coerceAtLeast(0)
+            val sub = if (mins < 60) {
+                getString(R.string.app_sub_recent_min, mins)
+            } else {
+                getString(R.string.app_sub_recent_hr, mins / 60)
             }
             out.add(
                 AppRow(
