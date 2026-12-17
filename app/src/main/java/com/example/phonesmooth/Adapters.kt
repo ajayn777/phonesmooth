@@ -27,6 +27,8 @@ class FileAdapter(
         val check: CheckBox = v.findViewById(R.id.cbFile)
         val name: TextView = v.findViewById(R.id.tvFileName)
         val info: TextView = v.findViewById(R.id.tvFileInfo)
+        val thumb: ImageView = v.findViewById(R.id.ivThumb)
+        val thumbIcon: TextView = v.findViewById(R.id.tvThumbIcon)
     }
 
     override fun getItemViewType(position: Int): Int =
@@ -52,6 +54,7 @@ class FileAdapter(
             val base = Scanner.root().absolutePath
             val rel = (f.parent ?: "").removePrefix(base)
             holder.name.text = f.name
+            Thumbs.load(holder.itemView.context, f, holder.thumb, holder.thumbIcon)
             holder.info.text = fmt(f.length()) + " · " + (if (rel.isEmpty()) "/" else rel)
             holder.check.setOnCheckedChangeListener(null)
             holder.check.isChecked = r.checked
